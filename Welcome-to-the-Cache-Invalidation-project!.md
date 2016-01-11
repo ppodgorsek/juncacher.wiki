@@ -9,15 +9,15 @@ Any questions/comments/new ideas? Feel free to contribute!
 
 ## How does it work?
 
-Cache invalidation happens in two steps:
-* identifying what the changes are,
-* performing the invalidation itself.
-
 In order to represent what has to be invalidated, invalidation entries have been created containing for example:
 * a type,
 * an ID,
 * a reference to the element having changed,
 * any other useful information.
+
+Cache invalidation happens in two steps:
+* identifying what the changes are,
+* performing the invalidation itself.
 
 ### Identifying and collecting changes
 
@@ -41,7 +41,7 @@ After an invalidation has been performed, the invalidated element must be consum
 
 It is possible that an invalidation fails therefore we don’t want to remove elements from the queue as soon as they are read in order to allow retries. If an error occurs during the invalidation, the element is not removed and it will be retried during the following processing.
 
-## How can I use this project?
+## How to use this project
 
 All artefacts of this project are available on Maven’s central repository, which makes it easy to use in your project.
 
