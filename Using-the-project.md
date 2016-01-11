@@ -8,14 +8,14 @@ If you are using Maven, simply declare the following dependencies:
 `        <version>${cache-invalidation.version}</version>`  
 `    </dependency>`
 
-* cache-invalidation-spring:
+* cache-invalidation-spring:  
 `    <dependency>`  
 `        <groupId>com.github.ppodgorsek.cache</groupId>`  
 `        <artifactId>cache-invalidation-spring</artifactId>`  
 `        <version>${cache-invalidation.version}</version>`  
 `    </dependency>`
 
-* cache-invalidation-varnish:
+* cache-invalidation-varnish:  
 `    <dependency>`  
 `        <groupId>com.github.ppodgorsek.cache</groupId>`  
 `        <artifactId>cache-invalidation-varnish</artifactId>`  
