@@ -1,1 +1,0 @@
-To avoid any misunderstandings, here are the definitions of the elements needed the cache invalidation mechanism.
