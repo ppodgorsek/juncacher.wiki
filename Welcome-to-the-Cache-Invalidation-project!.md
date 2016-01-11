@@ -33,13 +33,19 @@ The invalidation entries will be stored by/read from the logger.
 
 The invalidation processor is in charge of the invalidation. All calls from other parts of the application should be done to the processor to keep a consistent way of invalidating.
 
-By default, the cache invalidation will be based on a chain of caches that must be correctly kept up-to-date. Each helper has its own associated logger in order to have finer control over the invalidation in case retries are necessary due to errors in one layer.
-
 ### Consuming changes
 
 After an invalidation has been performed, the invalidated element must be consumed in order to avoid processing it again during the next processing.
 
 It is possible that an invalidation fails therefore we don’t want to remove elements from the queue as soon as they are read in order to allow retries. If an error occurs during the invalidation, the element is not removed and it will be retried during the following processing.
+
+### Invalidating several layers of cache
+
+A common use case is to have several layers of cache that must be correctly kept up-to-date, for example a Spring Cache (usually ehcache) and a HTTP cache (possibly Varnish).
+
+A helper is linked to one type of cache (Spring, Varnish, etc) and will be in charge of performing the invalidation for this type of cache. Helpers can be chained to invalidate a full stack.
+
+Each helper has its own associated logger in order to have finer control over the invalidation in case retries are necessary due to errors in one layer.
 
 ## How to use this project
 
