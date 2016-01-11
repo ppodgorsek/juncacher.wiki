@@ -5,7 +5,7 @@ The supported cache types are currently:
 * Varnish
 * others can be easily implemented.
 
-To avoid any misunderstandings, the major keywords have been defined in the [Definitions](https://github.com/ppodgorsek/cache-invalidation/wiki/Definitions) page. Any questions/comments/new ideas? Feel free to contribute!
+Any questions/comments/new ideas? Feel free to contribute!
 
 ## How does it work?
 
