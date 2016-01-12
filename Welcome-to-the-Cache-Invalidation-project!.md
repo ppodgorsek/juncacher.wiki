@@ -29,9 +29,13 @@ Two possibilities regarding changes:
 
 The invalidation entries will be stored by/read from the logger.
 
+![Collecting invalidation entries](https://github.com/ppodgorsek/cache-invalidation/blob/master/src/doc/uml/generated/collect_invalidation_entries.png)
+
 ### Triggering the invalidation
 
 The invalidation processor is in charge of the invalidation. All calls from other parts of the application should be done to the processor to keep a consistent way of invalidating.
+
+![Processing invalidation entries](https://github.com/ppodgorsek/cache-invalidation/blob/master/src/doc/uml/generated/process_invalidation_entries.png)
 
 ### Consuming changes
 
